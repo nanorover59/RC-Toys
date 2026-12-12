@@ -2,12 +2,14 @@ package rctoys.client.datagen;
 
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
+import net.minecraft.advancements.Advancement;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.recipes.RecipeCategory;
-import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
+import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.crafting.Recipe;
 import rctoys.RCToysMod;
 
 import java.util.concurrent.CompletableFuture;
@@ -18,8 +20,8 @@ public class RCToysRecipeProvider extends FabricRecipeProvider {
     }
 
     @Override
-    protected RecipeProvider createRecipeProvider(HolderLookup.Provider registryLookup, RecipeOutput exporter) {
-        return new RecipeProvider(registryLookup, exporter) {
+    protected RecipeProvider createRecipeProvider(HolderLookup.Provider registries, BootstrapContext<Recipe<?>> recipes, BootstrapContext<Advancement> advancements) {
+        return new RecipeProvider(recipes, advancements) {
             @Override
             public void buildRecipes() {
                 this.shaped(RecipeCategory.MISC, RCToysMod.CAR_ITEM)
@@ -72,7 +74,7 @@ public class RCToysRecipeProvider extends FabricRecipeProvider {
                         .pattern("c c")
                         .define('a', RCToysMod.MOTOR)
                         .define('b', Items.IRON_INGOT)
-                        .define('c', Items.BLACK_DYE)
+                        .define('c', Items.DYE.black())
                         .unlockedBy(this.getHasName(RCToysMod.MOTOR), has(RCToysMod.MOTOR))
                         .save(output);
                 this.shaped(RecipeCategory.MISC, RCToysMod.PROPELLER)

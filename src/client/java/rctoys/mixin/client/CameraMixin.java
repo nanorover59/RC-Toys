@@ -4,6 +4,7 @@ import net.minecraft.util.Mth;
 import net.minecraft.world.level.Level;
 import org.joml.Quaternionf;
 import org.joml.Vector3f;
+import org.joml.Vector3fc;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
@@ -31,11 +32,11 @@ public abstract class CameraMixin
     @Shadow private boolean detached;
     @Shadow private int matrixPropertiesDirty;
     @Shadow @Final private Quaternionf rotation;
-    @Shadow @Final private static Vector3f FORWARDS;
+    @Shadow @Final private static Vector3fc FORWARDS;
     @Shadow @Final private Vector3f forwards;
-    @Shadow @Final private static Vector3f UP;
+    @Shadow @Final private static Vector3fc UP;
     @Shadow @Final private Vector3f up;
-    @Shadow @Final private static Vector3f LEFT;
+    @Shadow @Final private static Vector3fc LEFT;
     @Shadow @Final private Vector3f left;
 
     @Shadow

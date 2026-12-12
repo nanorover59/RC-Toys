@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "rctoys:resonating_circuit"
+        "recipes": "rctoys:resonating_circuit"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -4,7 +4,6 @@ import net.minecraft.client.resources.sounds.AbstractTickableSoundInstance;
 import net.minecraft.client.resources.sounds.SoundInstance;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundSource;
-import net.minecraft.util.Mth;
 import rctoys.entity.AbstractRCEntity;
 
 public class RCMotorSound extends AbstractTickableSoundInstance
@@ -37,11 +36,11 @@ public class RCMotorSound extends AbstractTickableSoundInstance
         this.z = entity.getZ();
 
         if (entity.isEnabled() && Math.abs(entity.getThrottle()) > 0.0f) {
-            this.volume = Mth.clamp(this.volume + 0.05f, 0.0f, 1.0f);
-            this.pitch = Mth.clamp(this.pitch + 0.01f, 0.7f, 1.0f);
+            this.volume = Math.clamp(this.volume + 0.05f, 0.0f, 1.0f);
+            this.pitch = Math.clamp(this.pitch + 0.01f, 0.7f, 1.0f);
         } else {
-            this.volume = Mth.clamp(this.volume - 0.05f, 0.0f, 1.0f);
-            this.pitch = Mth.clamp(this.pitch - 0.01f, 0.7f, 1.0f);
+            this.volume = Math.clamp(this.volume - 0.05f, 0.0f, 1.0f);
+            this.pitch = Math.clamp(this.pitch - 0.01f, 0.7f, 1.0f);
         }
     }
 }

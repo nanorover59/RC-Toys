@@ -40,7 +40,7 @@ public class CarEntity extends AbstractRCEntity
 		}
 
 		double speed = Math.hypot(getDeltaMovement().x(), getDeltaMovement().z());
-		int maxJump = Mth.clamp((int) Mth.map(speed, 0.2, 0.8, 0, 40), 0, 40);
+		int maxJump = (int) Mth.clampedMap(speed, 0.2, 0.8, 0.0, 40.0);
 		
 		if(onGround()) {
 			setDeltaMovement(getDeltaMovement().scale(pitch == 0 ? 0.9 : 0.99));

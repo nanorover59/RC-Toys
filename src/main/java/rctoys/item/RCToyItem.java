@@ -71,7 +71,7 @@ public class RCToyItem extends Item
 		
 		if(abstractRCEntity != null)
 		{
-			Vec3 vec3d = pos.getCenter();
+			Vec3 vec3d = Vec3.atCenterOf(pos);
 			abstractRCEntity.setPos(vec3d.x, vec3d.y, vec3d.z);
 			abstractRCEntity.setYRot(player.getYRot());
 			abstractRCEntity.setQuaternion(new Quaternionf(new AxisAngle4f(abstractRCEntity.getYRot() * -Mth.DEG_TO_RAD + Mth.PI, 0.0f, 1.0f, 0.0f)));
@@ -82,7 +82,7 @@ public class RCToyItem extends Item
 			world.addFreshEntity(abstractRCEntity);
 			
 			if(world instanceof ServerLevel serverWorld)
-				EntityType.createDefaultStackConfig(serverWorld, stack, player).accept(abstractRCEntity);
+				EntityType.createDefaultStackConfig(serverWorld, stack, player).apply(abstractRCEntity);
 		}
 		
 		return abstractRCEntity;

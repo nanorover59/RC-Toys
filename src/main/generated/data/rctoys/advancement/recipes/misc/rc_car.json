@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "rctoys:rc_car"
+        "recipes": "rctoys:rc_car"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

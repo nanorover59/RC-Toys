@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "rctoys:propeller"
+        "recipes": "rctoys:propeller"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "rctoys:rc_plane"
+        "recipes": "rctoys:rc_plane"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

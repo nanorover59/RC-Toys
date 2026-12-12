@@ -5,15 +5,14 @@ import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.item.v1.ItemTooltipCallback;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
-import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.ModelLayerRegistry;
 import net.minecraft.ChatFormatting;
-import net.minecraft.client.Minecraft;
+import net.minecraft.client.core.registries.BuiltInClientRegistries;
 import net.minecraft.client.model.geom.ModelLayerLocation;
+import net.minecraft.client.renderer.entity.EntityRenderers;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.Entity;
-import org.lwjgl.glfw.GLFW;
 import rctoys.RCToysMod;
 import rctoys.client.render.entity.CarEntityRenderer;
 import rctoys.client.render.entity.PlaneEntityRenderer;
@@ -42,9 +41,9 @@ public class RCToysModClient implements ClientModInitializer
 	public void onInitializeClient()
 	{
 		ClientPlayNetworking.registerGlobalReceiver(MotorSoundS2CPacket.ID, (payload, context) -> DynamicSoundManager.receiveSoundPacket(payload, context));
-		EntityRendererRegistry.register(RCToysMod.CAR, context -> new CarEntityRenderer(context));
-		EntityRendererRegistry.register(RCToysMod.PLANE, context -> new PlaneEntityRenderer(context));
-		EntityRendererRegistry.register(RCToysMod.SUBMARINE, context -> new SubmarineEntityRenderer(context));
+		EntityRenderers.register(BuiltInClientRegistries.ENTITY_RENDERER, RCToysMod.CAR, CarEntityRenderer::new);
+		EntityRenderers.register(BuiltInClientRegistries.ENTITY_RENDERER, RCToysMod.PLANE, PlaneEntityRenderer::new);
+		EntityRenderers.register(BuiltInClientRegistries.ENTITY_RENDERER, RCToysMod.SUBMARINE, SubmarineEntityRenderer::new);
 		ModelLayerRegistry.registerModelLayer(MODEL_CAR_LAYER, CarEntityModel::getTexturedModelData);
 		ModelLayerRegistry.registerModelLayer(MODEL_PLANE_LAYER, PlaneEntityModel::getTexturedModelData);
 		ModelLayerRegistry.registerModelLayer(MODEL_SUBMARINE_LAYER, SubmarineEntityModel::getTexturedModelData);
@@ -65,7 +64,7 @@ public class RCToysModClient implements ClientModInitializer
 					RemoteControlUtil.control(client.options, entity);
 					
 					// Toggle camera tracking entity.
-					if(InputConstants.isKeyDown(Minecraft.getInstance().getWindow(), GLFW.GLFW_KEY_V)) {
+					if(InputConstants.isKeyDown(InputConstants.KEY_V)) {
 						if(!trackingEntityKeyPressed) {
 							trackingEntityKeyPressed = true;
 							

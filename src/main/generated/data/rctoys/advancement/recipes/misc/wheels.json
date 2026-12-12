@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "rctoys:wheels"
+        "recipes": "rctoys:wheels"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

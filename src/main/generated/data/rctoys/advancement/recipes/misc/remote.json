@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "rctoys:remote"
+        "recipes": "rctoys:remote"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -19,28 +19,29 @@ public class SubmarineEntityModel extends EntityModel<RCEntityRenderState> {
     }
 
     public static LayerDefinition getTexturedModelData() {
-        MeshDefinition modelData = new MeshDefinition();
-        PartDefinition modelPartData = modelData.getRoot();
+		MeshDefinition meshdefinition = new MeshDefinition();
+		PartDefinition partdefinition = meshdefinition.getRoot();
 
-        modelPartData.addOrReplaceChild("main", CubeListBuilder.create().texOffs(0, 0).addBox(-1.0F, -4.0F, -5.0F, 2.0F, 3.0F, 10.0F, new CubeDeformation(0.0F))
-                .texOffs(8, 13).addBox(-1.0F, -3.5F, 5.0F, 2.0F, 2.0F, 1.0F, new CubeDeformation(0.0F))
-                .texOffs(14, 13).addBox(-1.0F, -3.5F, -6.0F, 2.0F, 2.0F, 1.0F, new CubeDeformation(0.0F))
-                .texOffs(0, 13).addBox(-0.5F, -5.0F, 0.0F, 1.0F, 1.0F, 3.0F, new CubeDeformation(0.0F)), PartPose.offset(0.0F, 2.0F, 0.0F));
-        PartDefinition fins1 = modelPartData.addOrReplaceChild("fins1", CubeListBuilder.create(), PartPose.offset(-0.75F, -0.5F, 1.0F));
+		PartDefinition main = partdefinition.addOrReplaceChild("main", CubeListBuilder.create().texOffs(0, 0).addBox(-1.0F, -1.0F, -5.0F, 2.0F, 3.0F, 10.0F, new CubeDeformation(0.0F))
+				.texOffs(8, 13).addBox(-1.0F, -0.5F, -6.0F, 2.0F, 2.0F, 1.0F, new CubeDeformation(0.0F))
+				.texOffs(14, 13).addBox(-1.0F, -0.5F, 5.0F, 2.0F, 2.0F, 1.0F, new CubeDeformation(0.0F))
+				.texOffs(0, 13).addBox(-0.5F, -2.0F, -3.0F, 1.0F, 1.0F, 3.0F, new CubeDeformation(0.0F)), PartPose.offset(0.0F, 0.0F, 0.0F));
 
-        fins1.addOrReplaceChild("cube_r1", CubeListBuilder.create().texOffs(0, 18).addBox(-1.0F, -2.0F, 0.0F, 2.0F, 0.0F, 1.0F, new CubeDeformation(0.0F)), PartPose.offsetAndRotation(1.5F, 0.0F, 0.0F, 0.0F, 0.5236F, 0.0F));
+		PartDefinition fins1 = partdefinition.addOrReplaceChild("fins1", CubeListBuilder.create(), PartPose.offset(0.0F, -1.5F, 0.0F));
 
-        fins1.addOrReplaceChild("cube_r2", CubeListBuilder.create().texOffs(0, 17).addBox(-1.0F, -2.0F, 0.0F, 2.0F, 0.0F, 1.0F, new CubeDeformation(0.0F)), PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, 0.0F, -0.5236F, 0.0F));
+		PartDefinition cube_r1 = fins1.addOrReplaceChild("cube_r1", CubeListBuilder.create().texOffs(0, 18).addBox(-1.0F, -2.0F, -1.0F, 2.0F, 0.0F, 1.0F, new CubeDeformation(0.0F)), PartPose.offsetAndRotation(0.75F, 2.0F, -1.0F, 0.0F, -0.5236F, 0.0F));
 
-        modelPartData.addOrReplaceChild("fins2", CubeListBuilder.create().texOffs(8, 16).addBox(-1.75F, -2.5F, -5.5F, 1.0F, 0.0F, 2.0F, new CubeDeformation(0.0F))
-                .texOffs(14, 16).addBox(0.75F, -2.5F, -5.5F, 1.0F, 0.0F, 2.0F, new CubeDeformation(0.0F))
-                .texOffs(6, 18).addBox(0.0F, -4.5F, -5.5F, 0.0F, 1.0F, 2.0F, new CubeDeformation(0.0F))
-                .texOffs(10, 18).addBox(0.0F, -1.5F, -5.5F, 0.0F, 1.0F, 2.0F, new CubeDeformation(0.0F)), PartPose.offset(0.0F, 2.0F, 0.0F));
+		PartDefinition cube_r2 = fins1.addOrReplaceChild("cube_r2", CubeListBuilder.create().texOffs(0, 17).addBox(-1.0F, -2.0F, -1.0F, 2.0F, 0.0F, 1.0F, new CubeDeformation(0.0F)), PartPose.offsetAndRotation(-0.75F, 2.0F, -1.0F, 0.0F, 0.5236F, 0.0F));
 
-        PartDefinition prop = modelPartData.addOrReplaceChild("prop", CubeListBuilder.create().texOffs(14, 18).addBox(-1.0F, 0.0F, -7.0F, 2.0F, 0.0F, 1.0F, new CubeDeformation(0.0F))
-                .texOffs(0, 19).addBox(0.0F, -1.0F, -7.0F, 0.0F, 2.0F, 1.0F, new CubeDeformation(0.0F)), PartPose.offset(0.0F, -0.5F, 0.0F));
+		PartDefinition fins2 = partdefinition.addOrReplaceChild("fins2", CubeListBuilder.create().texOffs(8, 16).addBox(-1.75F, 0.0F, 3.5F, 1.0F, 0.0F, 2.0F, new CubeDeformation(0.0F))
+				.texOffs(14, 16).addBox(0.75F, 0.0F, 3.5F, 1.0F, 0.0F, 2.0F, new CubeDeformation(0.0F))
+				.texOffs(6, 18).addBox(0.0F, -2.0F, 3.5F, 0.0F, 1.0F, 2.0F, new CubeDeformation(0.0F))
+				.texOffs(10, 18).addBox(0.0F, 1.0F, 3.5F, 0.0F, 1.0F, 2.0F, new CubeDeformation(0.0F)), PartPose.offset(0.0F, 0.5F, 0.0F));
 
-        return LayerDefinition.create(modelData, 32, 32);
+		PartDefinition prop = partdefinition.addOrReplaceChild("prop", CubeListBuilder.create().texOffs(14, 18).addBox(-1.0F, 0.0F, 6.0F, 2.0F, 0.0F, 1.0F, new CubeDeformation(0.0F))
+				.texOffs(0, 19).addBox(0.0F, -1.0F, 6.0F, 0.0F, 2.0F, 1.0F, new CubeDeformation(0.0F)), PartPose.offset(0.0F, 0.5F, 0.0F));
+
+		return LayerDefinition.create(meshdefinition, 32, 32);
     }
 
     public void setupAnim(RCEntityRenderState state)

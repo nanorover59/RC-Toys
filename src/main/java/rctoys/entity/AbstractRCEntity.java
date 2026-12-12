@@ -17,6 +17,7 @@ import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.InterpolationHandler;
+import net.minecraft.world.entity.LinearInterpolationHandler;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
@@ -49,7 +50,6 @@ public abstract class AbstractRCEntity extends Entity
 
     private static final TicketType CHUNK_TICKET = TicketType.FORCED;
 
-	private final InterpolationHandler interpolator = new InterpolationHandler(this, 3);
 	public Quaternionf clientQuaternion;
 	public Quaternionf clientQuaternionPrevious;
 
@@ -137,16 +137,15 @@ public abstract class AbstractRCEntity extends Entity
 	}
 
 	@Override
-	public InterpolationHandler getInterpolation()
-	{
-		return this.interpolator;
+	protected InterpolationHandler createInterpolationHandler() {
+		return LinearInterpolationHandler.create(this, 3);
 	}
 
 	@Override
 	public void tick()
 	{
 		super.tick();
-		this.interpolator.interpolate();
+
 		Level level = level();
 
 		if(level.isClientSide())

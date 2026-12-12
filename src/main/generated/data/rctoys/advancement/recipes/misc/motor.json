@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "rctoys:motor"
+        "recipes": "rctoys:motor"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
