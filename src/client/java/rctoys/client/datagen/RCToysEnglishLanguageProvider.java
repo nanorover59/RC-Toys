@@ -17,6 +17,7 @@ public class RCToysEnglishLanguageProvider extends FabricLanguageProvider {
         // Items
         translationBuilder.add(RCToysMod.CAR_ITEM, "RC Car");
         translationBuilder.add(RCToysMod.PLANE_ITEM, "RC Plane");
+        translationBuilder.add(RCToysMod.SUBMARINE_ITEM, "RC Submarine");
         translationBuilder.add(RCToysMod.REMOTE, "Remote Controller");
         translationBuilder.add(RCToysMod.RESONATING_CIRCUIT, "Resonating Circuit");
         translationBuilder.add(RCToysMod.MOTOR, "Motor");

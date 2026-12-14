@@ -1,0 +1,17 @@
+// 26.4	-999999999-01-01T00:00:00	RC Toys/Model Definitions
+faeadef2b8785fad938a0b5d2fb26d6aa8acaafe assets/rctoys/items/motor.json
+cc48f44d3cc0d3f9122e3d7c6cbae5d4a6b0b02d assets/rctoys/items/propeller.json
+4d906fde95fa59f904519e13005245a45600208d assets/rctoys/items/rc_car.json
+d33d8f5e74faa368ba6faa9544eadb5ff153b179 assets/rctoys/items/rc_plane.json
+112b2c12854d749758ae6c2ad7b67b6d3cfc7929 assets/rctoys/items/rc_submarine.json
+2d87ddcd5cb1aadbe63b616d9028d6f15c8ef51a assets/rctoys/items/remote.json
+fa8cc8f42458e19dd3f9e1ecdf36cd6469df8a64 assets/rctoys/items/resonating_circuit.json
+95f44e77cda8f97a9965ec683e52f8b421a44bdd assets/rctoys/items/wheels.json
+150756daf045af70ded4e42b0bcf8c227fec0b62 assets/rctoys/models/item/motor.json
+1f18341d60d2217acaf4e21bdaa90111ee1afab2 assets/rctoys/models/item/propeller.json
+ec2df614cc32b754d2eb50c3501e9fda3cf76a6b assets/rctoys/models/item/rc_car.json
+e3c107b6505b470bfa26f47ca015e9e777c74dfe assets/rctoys/models/item/rc_plane.json
+fb5ff791686094b98a17c7134950de8b739fcfb0 assets/rctoys/models/item/rc_submarine.json
+bd01f913414d32fbe2b6ae4c633cdb8e1eb6f11f assets/rctoys/models/item/remote.json
+40bc12af07916b8c82f4c5545d639db0f587716e assets/rctoys/models/item/resonating_circuit.json
+30316cd449c378aa79ae6fc7fe5011bdac72286a assets/rctoys/models/item/wheels.json

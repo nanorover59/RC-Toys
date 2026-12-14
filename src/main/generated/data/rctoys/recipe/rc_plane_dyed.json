@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_dye",
+  "dye": "#minecraft:dyes",
+  "group": "dyed_rc_plane",
+  "result": {
+    "id": "rctoys:rc_plane"
+  },
+  "target": "rctoys:rc_plane"
+}

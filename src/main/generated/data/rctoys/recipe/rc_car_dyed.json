@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_dye",
+  "dye": "#minecraft:dyes",
+  "group": "dyed_rc_car",
+  "result": {
+    "id": "rctoys:rc_car"
+  },
+  "target": "rctoys:rc_car"
+}

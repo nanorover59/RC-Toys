@@ -21,6 +21,7 @@ public class RCToysItemModelProvider extends FabricModelProvider {
     public void generateItemModels(ItemModelGenerators itemModelGenerator) {
         itemModelGenerator.generateItemWithTintedBaseLayer(RCToysMod.CAR_ITEM, -48340);
         itemModelGenerator.generateItemWithTintedBaseLayer(RCToysMod.PLANE_ITEM, -16201290);
+        itemModelGenerator.generateItemWithTintedBaseLayer(RCToysMod.SUBMARINE_ITEM, -48340);
         itemModelGenerator.generateFlatItem(RCToysMod.REMOTE, ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(RCToysMod.RESONATING_CIRCUIT, ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(RCToysMod.MOTOR, ModelTemplates.FLAT_ITEM);

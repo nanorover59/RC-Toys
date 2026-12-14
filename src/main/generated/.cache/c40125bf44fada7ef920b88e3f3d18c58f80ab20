@@ -1,0 +1,19 @@
+// 26.4	-999999999-01-01T00:00:00	RC Toys/RCToysRecipeProvider
+384bea41955358170bf604f11ae41e59017ebd1c data/rctoys/advancement/recipes/misc/motor.json
+ed3703f931c293594dfadb6281d2e6dbaf493f19 data/rctoys/advancement/recipes/misc/propeller.json
+f8a812c35a04577b041f1ea69ac5a37b91be802f data/rctoys/advancement/recipes/misc/rc_car.json
+225a8fcc1345a5bac982b31c7234fe04b2b70b29 data/rctoys/advancement/recipes/misc/rc_car_dyed.json
+d06742d954991cb056dde35ddb8ee7c43931bc91 data/rctoys/advancement/recipes/misc/rc_plane.json
+d22e314392c14fe15b8a1d0455ad20353550281d data/rctoys/advancement/recipes/misc/rc_plane_dyed.json
+c248e83606e243c0e7d9a7fdaa31e817d397346c data/rctoys/advancement/recipes/misc/remote.json
+cf620c94d98bece671b6d639f70355de8255b008 data/rctoys/advancement/recipes/misc/resonating_circuit.json
+2f15ccec642a122b7692576af52e9809faa0fd18 data/rctoys/advancement/recipes/misc/wheels.json
+b72bf70745134d3e657e156d24c25980e67c0142 data/rctoys/recipe/motor.json
+8cf88bacdbf17c2af91cd916ac84b39c4bbd6960 data/rctoys/recipe/propeller.json
+201b5b40149caeabf96393f3a0e08e107b4b07f2 data/rctoys/recipe/rc_car.json
+5b18e350dfb723505eacfc4ada0370007e675294 data/rctoys/recipe/rc_car_dyed.json
+1c046b08c7adfb2fa031db84c2d8e63c636dd060 data/rctoys/recipe/rc_plane.json
+f51961cf3f788dd3e46d45a4f8e5191ce1290fa6 data/rctoys/recipe/rc_plane_dyed.json
+da8f3fb8f8dfa0dd1ea8c9e565e063e0d17bf06f data/rctoys/recipe/remote.json
+25b40ef1c7c32b1d3769f20d7eb062f7fd47b198 data/rctoys/recipe/resonating_circuit.json
+3779fe5db99a526f51578f30a8feaf187e6a0063 data/rctoys/recipe/wheels.json
